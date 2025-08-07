@@ -1,0 +1,69 @@
+@media (max-width: 1024px) {
+  /* Hero Section */
+  .hero-title {
+    font-size: 110px !important;
+  }
+  .hero-name {
+    font-size: 64px !important;
+  }
+
+  /* Right side hero image */
+  .hero-image {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+  }
+
+  /* Stats Section */
+  .stats-section {
+    flex-direction: column !important;
+    text-align: center;
+    padding: 20px;
+  }
+
+  /* Portfolio Cards */
+  .portfolio-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .portfolio-grid img {
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  /* Skills Progress Circles */
+  .skill-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .skill-card > div:first-child {
+    margin-bottom: 20px;
+  }
+
+  /* Testimonial Section */
+  .testimonial-text {
+    width: 100% !important;
+    max-width: 90% !important;
+  }
+
+  /* Footer */
+  .footer-message-box {
+    flex-direction: column;
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+
+  .footer-message-box p {
+    text-align: center;
+  }
+
+  .footer-overlap-img {
+    position: static !important;
+    width: 100px !important;
+    height: auto !important;
+    margin: 0 auto 20px;
+    display: block;
+  }
+}
